@@ -1,0 +1,20 @@
+sh_name,full_name,wt,dam,prot,price,stat1,mod1,stat2,mod2,stat3,mod3,stat4,mod4,spell,cur_chrg,max_chrg,type,slot
+LaDa,Large Dagger,550,4,0,2.9,None,None,None,None,None,None,None,None,None,None,None,hi,larata
+BaHa,Battle-Hammer,12000,20,0,1666.6,clo,-20,None,None,None,None,None,None,None,None,None,h,lara
+ShSw,Shadowsword,1500,25,0,250.0,l_p,-30,sta,-50,lock,-30,None,None,Steal Life,30,20,hi,lara
+BoRf,Bolt-Rifle,3500,18,0,2333.3,lon,20,None,None,None,None,None,None,None,None,None,hi,lara
+StLe,Studded Leather,3500,0,7,158.3,None,None,None,None,None,None,None,None,None,None,None,h,to
+HeCh,Heavy Chainmail,12500,0,11,566.6,clo,-6,lon,-5,None,None,None,None,None,None,None,h,to
+FiRg,Fire Ring,80,0,1,416.6,None,None,None,None,None,None,None,None,Fire Ball,20,16,hi,lrrrta
+GdRg,Ring of the Goddess,80,0,3,291.6,s_p,40,None,None,None,None,None,None,None,None,None,hi,lrrrta
+IcRg,Ice Ring,80,0,4,350.0,l_p,15,None,None,None,None,None,None,Frost Splinter,20,16,hi,lrrrta
+GdAm,Goddess's Amulet,50,0,8,9000.0,luc,15,None,None,None,None,None,None,None,None,None,hi,ne
+TfAm,Thief's Amulet,350,0,1,208.3,dex,+30,lock,+30,None,None,None,None,None,None,None,hi,ne
+Boot,Boots,1100,0,2,4.5,None,None,None,None,None,None,None,None,None,None,None,h,fe
+CyHm,Helmet with Crystal,1900,0,15,250.0,m_r,25,None,None,None,None,None,None,None,None,None,hi,he
+BsHm,Blackstone Helmet,3000,0,16,0,lon,-20,cri,-20,clo,-30,str,-20,None,None,None,hi,he
+LuHm,Lugh's Hand Helmet,2500,0,20,1166.6,luc,35,None,None,None,None,None,None,None,None,None,hi,he
+IsCp,Iskai Chest-Plate,800,0,2,33.3,None,None,None,None,None,None,None,None,None,None,None,i,to
+IsMp,Iskai Metal Plate,1200,0,4,54.1,None,None,None,None,None,None,None,None,None,None,None,i,to
+IsLs,Iskai Long-Sword,2100,13,0,316.6,clo,-5,None,None,None,None,None,None,None,None,None,i,lara
+IsLa,Iskai Lance,2500,18,0,625.0,clo,-6,None,None,None,None,None,None,None,None,None,i,lara
